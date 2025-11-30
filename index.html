@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://cdn.boxicons.com/3.0.3/fonts/basic/boxicons.min.css' rel='stylesheet'>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="container">
+
+        <div class="search-box">
+            <input type="text" placeholder="Enter Location "> 
+            <button class="search">  <i class=' bx  bx-search'></i> </button>
+        </div>
+
+        <div class="weather-box">
+            <div class="box">
+                <div class="info-weather">
+                    <div class="weather">
+                        <img src="img/sample.png" alt="" class="wimg" >
+                        <h1 class="temp"> <span>°C</span></h1>
+                        <p class="des"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="weather-details">
+            <div class="humidity">
+                <i class='bx  bx-water'></i> 
+                <div class="text">
+                      <div class="info-humidity">
+                        <span class="humidity-detail">0%</span>
+                      </div><p>Humidity</p>
+                </div>
+            </div>
+
+            <div class="wind">
+                <i class='bx  bx-wind'></i> 
+                <div class="text">
+                      <div class="info-wind">
+                        <span class="wind-detail">0 km/hr</span>
+                      </div><p>Wind/speed</p>
+                </div>
+            </div>
+        </div>
+
+       
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
